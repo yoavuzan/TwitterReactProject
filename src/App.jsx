@@ -1,12 +1,15 @@
-
-import './App.css'
+import "./App.css";
 import PostTweet from "./components/PostTweet";
-
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 function App() {
   return (
-  <PostTweet/>
-  )
+    <BrowserRouter>
+      <Routes>
+        <Route path="/tweet" element={<PostTweet />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
