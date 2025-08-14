@@ -1,0 +1,41 @@
+.tweeTxt {
+  width: 100%;
+  max-width: 700px;
+  min-height: 150px;
+  padding: 10px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  resize: none;
+  outline: none;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.tweeTxt:focus {
+  border-color: #1da1f2; /* Twitter blue */
+}
+
+.tweetBtn {
+  background-color: #1da1f2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.tweetBtn:hover {
+  background-color: #0d8ddb;
+}
+
+.newTweet {
+  display: inline;
+  flex-direction: column;
+  align-items: center;
+}
