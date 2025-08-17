@@ -1,0 +1,44 @@
+import { useState, useContext } from "react";
+import UserContext from "../context/UserContext";
+import { useNavigate } from "react-router-dom";
+
+function Profile() {
+  const navigate = useNavigate();
+  const { _, setUsername } = useContext(UserContext);
+  const [inputValue, setInputValue] = useState("");
+
+  const onSave = () => {
+    setUsername(inputValue);
+    alert(`Username saved: ${inputValue}`);
+    navigate("/tweet");
+  };
+
+  return (
+    <div style={{ padding: "20px", maxWidth: "300px", margin: "0 auto" }}>
+      <h2>Profile</h2>
+      <input
+        type="text"
+        value={inputValue}
+        onChange={(e) => setInputValue(e.target.value)}
+        placeholder="Enter username"
+        style={{ width: "100%", padding: "8px", marginBottom: "10px" }}
+      />
+      <button
+        onClick={onSave}
+        style={{
+          width: "100%",
+          padding: "10px",
+          backgroundColor: "#4cafef",
+          color: "white",
+          border: "none",
+          borderRadius: "5px",
+          cursor: "pointer",
+        }}
+      >
+        Save
+      </button>
+    </div>
+  );
+}
+
+export default Profile;
