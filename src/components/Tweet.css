@@ -1,0 +1,37 @@
+.tweet {
+  width: 100%;
+  max-width: 500px;
+  background-color: #fff;
+  border: 1px solid #e6ecf0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 10px auto;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.tweet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.tweet-user {
+  font-weight: bold;
+  color: #14171a;
+}
+
+.tweet-date {
+  font-size: 0.85rem;
+  color: #657786;
+}
+
+.tweet-body {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #14171a;
+  white-space: pre-wrap; 
+  word-wrap: break-word; 
+  overflow-wrap: break-word; 
+}
