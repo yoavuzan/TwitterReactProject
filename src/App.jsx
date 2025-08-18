@@ -1,9 +1,9 @@
 import PostTweet from "./Pages/PostTweet";
 import Profile from "./Pages/Profile";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import SimpleNavbar from "./components/SimpleNavbar";
 import { useState } from "react";
 import UserContext from "./context/UserContext";
+import SimpleNavbar from "./components/SimpleNavbar";
 
 function App() {
   const [username, setUsername] = useState("DEFAULT_USER");
