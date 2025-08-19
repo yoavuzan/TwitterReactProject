@@ -57,7 +57,7 @@ src/
 
 🚀 Getting Started
 1. Clone the repo
-git clone https://github.com/yourusername/TwitterReactProject.git
+git clone https://github.com/yoavuzan/TwitterReactProject.git
 cd TwitterReactProject
 
 2. Install dependencies
