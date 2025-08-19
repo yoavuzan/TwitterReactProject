@@ -36,17 +36,22 @@ src/
 ├── auth/
 │   ├── AuthContext.jsx       # React Context for auth
 │   └── AuthProvider.jsx      # Provides auth state (user, login, logout, displayName)
+
 ├── components/
 │   ├── SimpleNavbar.jsx      # Navbar shown after login
 │   └── Tweet.jsx             # Renders individual tweets
+
 ├── context/
 │   └── UserContext.js        # Legacy context (replaced by AuthContext)
+
 ├── data/
 │   └── supabaseClient.js     # Supabase client setup
+
 ├── pages/
 │   ├── SignIn.jsx            # Login / Register
 │   ├── Profile.jsx           # Profile page to set display name
 │   └── PostTweet.jsx         # Post and view tweets
+
 ├── App.jsx                   # Main router
 └── main.jsx                  # Entry point
 
